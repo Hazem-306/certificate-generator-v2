@@ -1,0 +1,36 @@
+# Certificate Generator — Streamlit configuration (theme: warm neutrals + terracotta accents)
+
+[ui]
+hideTopBar = true               # removes the top bar, incl. the "running man" status widget
+
+[client]
+toolbarMode = "minimal"         # no Deploy button / developer menu
+showErrorDetails = "type"
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+maxUploadSize = 200             # MB
+enableXsrfProtection = true
+fileWatcherType = "auto"
+
+[runner]
+fastReruns = true
+
+[theme]
+base = "light"
+primaryColor = "#D97757"              # terracotta
+backgroundColor = "#F0EEE6"           # warm ivory
+secondaryBackgroundColor = "#FAF9F5"  # light cream
+textColor = "#141413"
+linkColor = "#BD5D3A"
+borderColor = "#E3DFD3"
+font = "sans-serif"
+headingFont = "serif"
+baseRadius = "0.8rem"
+buttonRadius = "0.65rem"
+showWidgetBorder = true
+paddingTop = "1rem"
